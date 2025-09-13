@@ -1,0 +1,12 @@
+{
+  "name": "omcaro",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "install:bmad": "echo 'Running bmad install...'"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
